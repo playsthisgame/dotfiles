@@ -159,10 +159,18 @@ alt-shift-k = ['join-with up', 'mode main']
 alt-shift-l = ['join-with right', 'mode main']
 
 [workspace-to-monitor-force-assignment]
+1 = ['DELL C2422HE', 'built-in']
+2 = ['DELL C2422HE', 'built-in']
+3 = ['DELL C2422HE', 'built-in']
+4 = ['DELL C2422HE', 'built-in']
+5 = ['DELL C2422HE', 'built-in']
+6 = ['DELL C2422HE', 'built-in']
+7 = ['DELL C2422HE', 'built-in']
 8 = 'DELL P2422H'
 9 = 'DELL C2422HE'
-# 8 = 'DELL U2419H'
-# 9 = 'Vg279'
+S = ['DELL C2422HE', 'built-in']
+W = ['DELL C2422HE', 'built-in']
+E = ['DELL C2422HE', 'built-in']
 
 # float these annoying microsoft popups
 [[on-window-detected]]

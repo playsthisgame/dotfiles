@@ -18,3 +18,9 @@ plugins.json
 # the plugin_action binds just silently do nothing.
 plugins/github/
 plugins/config/
+
+# herdr runtime state / managed installs (machine-local)
+*.sock.agent
+session-snapshots/
+plugins/.locks/
+plugins/github-installations/
